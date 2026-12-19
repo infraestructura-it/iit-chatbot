@@ -45,10 +45,10 @@ function TopicCard({ topic, onClick }) {
       }}>
         {topic.cat.toUpperCase()}
       </div>
-      <div style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.3, marginBottom: 8 }}>
+      <div style={{ fontSize: 15, fontWeight: 700, lineHeight: 1.3, marginBottom: 8 }}>
         {topic.title}
       </div>
-      <div style={{ fontSize: 11, color: BRAND.muted, lineHeight: 1.5 }}>
+      <div style={{ fontSize: 13, color: BRAND.muted, lineHeight: 1.5 }}>
         {topic.desc}
       </div>
       <div style={{ marginTop: 14, fontSize: 11, color: topic.color, letterSpacing: 1 }}>
@@ -173,8 +173,8 @@ function ChatView({ topic, onBack }) {
 
   return (
     <div style={{
-      display: "flex", flexDirection: "column", height: "100vh",
-      background: BRAND.bg, fontFamily: "'Space Mono', monospace", color: BRAND.text,
+      display: "flex", flexDirection: "column", height: "100%",
+      background: BRAND.bg, fontFamily: "'Inter', system-ui, sans-serif", color: BRAND.text,
     }}>
       {/* ── Header ── */}
       <div style={{
@@ -293,8 +293,8 @@ function HomeView({ onSelect }) {
 
   return (
     <div style={{
-      minHeight: "100vh", background: BRAND.bg,
-      fontFamily: "'Space Mono', monospace", color: BRAND.text,
+      minHeight: "100%", background: BRAND.bg,
+      fontFamily: "'Inter', system-ui, sans-serif", color: BRAND.text,
     }}>
       {/* Hero */}
       <div style={{
@@ -310,7 +310,7 @@ function HomeView({ onSelect }) {
           INFRAESTRUCTURA IT · BOGOTÁ · 2026
         </div>
         <h1 style={{
-          fontFamily: "'Syne', sans-serif", fontWeight: 800, margin: 0,
+          fontFamily: "'Space Grotesk', system-ui, sans-serif", fontWeight: 700, letterSpacing: "-0.03em", margin: 0,
           fontSize: "clamp(28px, 6vw, 52px)", lineHeight: 1.05,
           background: `linear-gradient(135deg, ${BRAND.cyan} 0%, ${BRAND.green} 100%)`,
           WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
@@ -318,8 +318,8 @@ function HomeView({ onSelect }) {
           Asistente IIT
         </h1>
         <p style={{
-          color: BRAND.muted, fontSize: 13, marginTop: 14,
-          letterSpacing: 1, lineHeight: 1.6,
+          color: BRAND.muted, fontSize: 16, marginTop: 14,
+          lineHeight: 1.6,
         }}>
           Selecciona un tema y te asesoro en tiempo real<br />
           sobre infraestructura IT, IoT, solar y automatización.
@@ -354,6 +354,7 @@ function HomeView({ onSelect }) {
       {/* Grid */}
       <div style={{
         padding: "24px 16px 60px",
+        maxWidth: 1200, margin: "0 auto",
         display: "grid",
         gridTemplateColumns: "repeat(auto-fill, minmax(160px, 1fr))",
         gap: 12,
